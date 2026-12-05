@@ -1,0 +1,7 @@
+﻿participant_id;latin_square_sequence;mission_index;technique_applied;task_time_ms;total_clicks;excess_clicks_delay;perceived_speed_likert;estimated_time_sec;satisfaction_likert;timestamp;mission_completed_at;filter_requests;cart_requests;first_filter_at_ms;first_cart_at_ms;delay_actual_mean_ms;delay_max_deviation_ms;correct_product;cart_product_ids;filters_applied;cart_closed_during_wait;mission_restarts
+P15;3;1;spinner;23929;4;0;5;5;5;2026-11-27T18:10:31.556Z;2026-11-27T18:04:36.693Z;1;1;8043;16028;5002,5;4,7;0;fone-06;categoria=Fones de Ouvido;0;0
+P15;3;2;progress;23549;4;0;4;7;5;2026-11-27T18:10:31.556Z;2026-11-27T18:05:36.282Z;1;1;8000;16403;5003,8;5,6;0;gpu-01;categoria=Placas de Vídeo;0;0
+P15;3;3;optimistic;13365;5;2;5;3;5;2026-11-27T18:10:31.556Z;2026-11-27T18:06:17.938Z;1;1;7497;10875;5001,8;1,8;0;mon-05;categoria=Monitores;0;0
+P15;3;4;skeleton;78391;13;0;4;6;5;2026-11-27T18:10:31.556Z;2026-11-27T18:08:03.455Z;2;1;31635;57885;5008,8;11,6;0;mon-01;"categoria=Monitores > categoria=Monitores;taxa=144 Hz";0;0
+P15;3;5;blank;49227;13;1;4;4;5;2026-11-27T18:10:31.556Z;2026-11-27T18:09:16.792Z;2;1;10119;42450;5008,7;13;1;mouse-01;"categoria=Mouses > categoria=Mouses;dpi=4000 DPI";0;0
+P15;3;6;static;25773;7;0;4;5;5;2026-11-27T18:10:31.556Z;2026-11-27T18:10:11.253Z;1;1;8125;18996;5005,9;7,4;1;cpu-03;"categoria=Processadores;nucleos=8 núcleos";0;0

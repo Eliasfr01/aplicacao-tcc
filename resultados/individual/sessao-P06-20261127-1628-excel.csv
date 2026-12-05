@@ -1,0 +1,7 @@
+﻿participant_id;latin_square_sequence;mission_index;technique_applied;task_time_ms;total_clicks;excess_clicks_delay;perceived_speed_likert;estimated_time_sec;satisfaction_likert;timestamp;mission_completed_at;filter_requests;cart_requests;first_filter_at_ms;first_cart_at_ms;delay_actual_mean_ms;delay_max_deviation_ms;correct_product;cart_product_ids;filters_applied;cart_closed_during_wait;mission_restarts
+P06;6;1;skeleton;53392;7;0;4;4;4;2026-11-26T18:39:13.054Z;2026-11-26T18:34:14.056Z;2;1;5786;46745;5008,3;14,6;1;gpu-01;"categoria=Placas de Vídeo > categoria=Placas de Vídeo;marca=MSI;memoria=8 GB";0;0
+P06;6;2;blank;38248;7;0;4;3;4;2026-11-26T18:39:13.054Z;2026-11-26T18:35:33.156Z;1;1;23859;31901;5009,9;11;1;fone-01;"categoria=Fones de Ouvido;preco=200-400;conexao=Sem fio (Bluetooth);tipo=Fone de ouvido";0;0
+P06;6;3;static;37274;7;0;3;5;4;2026-11-26T18:39:13.054Z;2026-11-26T18:36:31.667Z;1;1;23670;30740;5009,7;14,6;1;tec-01;"categoria=Teclados;tipo=Mecânico;iluminacao=RGB;padrao=ABNT2";0;0
+P06;6;4;spinner;43410;9;0;4;4;4;2026-11-26T18:39:13.054Z;2026-11-26T18:37:35.465Z;1;1;29426;36778;5002,5;3,8;1;mon-02;"categoria=Monitores;taxa=180 Hz";0;0
+P06;6;5;progress;29167;6;0;3;5;4;2026-11-26T18:39:13.054Z;2026-11-26T18:38:19.114Z;1;1;15670;22676;5006;7,3;1;mouse-01;"categoria=Mouses;formato=Ergonômico vertical;dpi=4000 DPI";0;0
+P06;6;6;optimistic;25436;6;2;5;1;4;2026-11-26T18:39:13.054Z;2026-11-26T18:39:03.263Z;1;1;21063;23587;;;1;cpu-03;"categoria=Processadores;nucleos=8 núcleos;soquete=AM5";0;0

@@ -1,0 +1,7 @@
+﻿participant_id;latin_square_sequence;mission_index;technique_applied;task_time_ms;total_clicks;excess_clicks_delay;perceived_speed_likert;estimated_time_sec;satisfaction_likert;timestamp;mission_completed_at;filter_requests;cart_requests;first_filter_at_ms;first_cart_at_ms;delay_actual_mean_ms;delay_max_deviation_ms;correct_product;cart_product_ids;filters_applied;cart_closed_during_wait;mission_restarts
+P18;6;1;skeleton;35231;3;0;5;5;5;2026-11-27T19:01:11.849Z;2026-11-27T18:58:03.546Z;0;1;;27462;5010,2;10,2;1;gpu-01;;0;0
+P18;6;2;blank;26037;4;0;5;5;5;2026-11-27T19:01:11.849Z;2026-11-27T18:58:46.767Z;1;1;5617;20190;5012,5;13,5;0;fone-07;categoria=Fones de Ouvido;0;0
+P18;6;3;static;37399;4;0;5;5;5;2026-11-27T19:01:11.849Z;2026-11-27T18:59:34.469Z;1;1;4561;31512;5011,6;12,2;1;tec-01;categoria=Teclados;0;0
+P18;6;4;spinner;26218;4;0;5;5;5;2026-11-27T19:01:11.849Z;2026-11-27T19:00:09.326Z;1;1;4126;20549;5005;5,7;1;mon-02;categoria=Monitores;0;0
+P18;6;5;progress;19950;4;0;5;5;5;2026-11-27T19:01:11.849Z;2026-11-27T19:00:36.054Z;1;1;4885;14287;5005,8;6,8;1;mouse-01;categoria=Mouses;0;0
+P18;6;6;optimistic;21933;4;1;5;5;5;2026-11-27T19:01:11.849Z;2026-11-27T19:01:06.631Z;1;1;4159;20913;5015,6;15,6;1;cpu-03;categoria=Processadores;0;0
